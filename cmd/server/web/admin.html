@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bella Barbershop — Admin</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="top-links"><a href="/">&larr; Back to booking page</a></div>
+
+  <div class="card card-wide">
+    <h1>Admin — Bookings</h1>
+    <p class="subtitle">Sign in with the admin credentials to view and manage bookings.</p>
+
+    <form id="login-form">
+      <label for="admin-user">Username</label>
+      <input type="text" id="admin-user" required>
+
+      <label for="admin-pass">Password</label>
+      <input type="password" id="admin-pass" required>
+
+      <button type="submit" class="primary-btn">Sign in</button>
+      <div id="login-error" class="message error" hidden></div>
+    </form>
+
+    <div id="bookings-section" hidden>
+      <div class="table-wrap">
+        <table id="bookings-table">
+          <thead>
+            <tr>
+              <th>When</th>
+              <th>Customer</th>
+              <th>Email</th>
+              <th>Service</th>
+              <th>Stylist</th>
+              <th>Status</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="/admin.js"></script>
+</body>
+</html>

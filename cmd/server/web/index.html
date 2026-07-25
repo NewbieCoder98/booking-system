@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bella Barbershop — Book an appointment</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="top-links"><a href="/admin.html">Admin login &rarr;</a></div>
+
+  <div class="card">
+    <h1>Bella Barbershop</h1>
+    <p class="subtitle">Pick a service, a stylist, and a date to see available times.</p>
+
+    <label for="service">Service</label>
+    <select id="service"></select>
+
+    <label for="stylist">Stylist</label>
+    <select id="stylist"></select>
+
+    <label for="date">Date</label>
+    <input type="date" id="date">
+
+    <button type="button" class="primary-btn" id="check-availability">Check availability</button>
+
+    <div id="slots"></div>
+
+    <form id="booking-form" hidden>
+      <label for="name">Your name</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="phone">Phone (optional)</label>
+      <input type="tel" id="phone">
+
+      <button type="submit" class="primary-btn">Confirm booking</button>
+    </form>
+
+    <div id="message" class="message" hidden></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
