@@ -32,6 +32,18 @@ Then open:
 - http://localhost:8080/admin.html — admin page (default credentials:
   `admin` / `changeme`, override via `ADMIN_USER` / `ADMIN_PASSWORD` env vars)
 
+## Live demo
+
+The public booking page needs no login — book a slot directly. To also
+try the admin page (view/cancel bookings), use:
+
+- URL: `<live demo URL>/admin.html`
+- Username: `demo`
+- Password: `demo1234`
+
+(Deliberately public, low-stakes credentials — this is a portfolio demo
+with no real customer data behind it.)
+
 ## Architecture decisions
 
 - **Storage is built behind a `Store` interface**
@@ -58,8 +70,10 @@ Then open:
 2. On Render: New → Web Service → connect the repo.
 3. Build command: `go build -o app ./cmd/server`
 4. Start command: `./app`
-5. Environment variables: `DB_PATH=data.db`, `ADMIN_USER`, `ADMIN_PASSWORD`
-   (Render sets `PORT` automatically — the app already reads it).
+5. Environment variables: `DB_PATH=data.db`, `ADMIN_USER=demo`,
+   `ADMIN_PASSWORD=demo1234` (or your own — just keep the README's Live
+   demo section in sync). Render sets `PORT` automatically — the app
+   already reads it.
 
 Note: Render's free tier disk is ephemeral on redeploy, so `data.db`
 resets then — fine for a portfolio demo, not for real production data
