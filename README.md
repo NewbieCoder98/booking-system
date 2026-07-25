@@ -8,6 +8,8 @@ Built as a freelance portfolio piece — the goal is to demonstrate the
 exact shape of one of the most commonly requested small-business freelance
 jobs, not just an abstract coding exercise.
 
+**Live demo:** https://booking-system-wfzr.onrender.com
+
 ## Status
 
 Backend and frontend both done: models, storage (with double-booking
@@ -37,7 +39,7 @@ Then open:
 The public booking page needs no login — book a slot directly. To also
 try the admin page (view/cancel bookings), use:
 
-- URL: `<live demo URL>/admin.html`
+- URL: https://booking-system-wfzr.onrender.com/admin.html
 - Username: `demo`
 - Password: `demo1234`
 
